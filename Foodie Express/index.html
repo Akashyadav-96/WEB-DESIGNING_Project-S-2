@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Foodie Express</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    Foodie Express
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600" alt="Pizza">
+        <div class="card-content">
+            <h3>Cheese Pizza</h3>
+            <p class="price">₹199</p>
+            <button onclick="addToCart('Cheese Pizza',299)">Add To Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" alt="Burger">
+        <div class="card-content">
+            <h3>Burger</h3>
+            <p class="price">₹120</p>
+            <button onclick="addToCart('Burger',149)">Add To Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600" alt="Pasta">
+        <div class="card-content">
+            <h3>White Sauce Pasta</h3>
+            <p class="price">₹140</p>
+            <button onclick="addToCart('White Sauce Pasta',199)">Add To Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=600" alt="Noodles">
+        <div class="card-content">
+            <h3>Noodles</h3>
+            <p class="price">₹120</p>
+            <button onclick="addToCart('Noodles',99)">Add To Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ82peCYlvAa-zS_QwZweVJo-eKE9LuzAvSCA&s" alt="Cake">
+        <div class="card-content">
+            <h3>Chocolate Cake</h3>
+            <p class="price">₹150</p>
+            <button onclick="addToCart('Chocolate Cake',199)">Add To Cart</button>
+        </div>
+    </div>
+
+</div>
+
+<div class="cart">
+
+    <h2>🛒 Your Cart</h2>
+
+    <ul id="cartItems"></ul>
+
+    <div class="total">
+        Total: ₹<span id="total">0</span>
+    </div>
+
+    <div class="btn-group">
+        <button class="checkout-btn" onclick="openCheckout()">
+            Proceed To Checkout
+        </button>
+
+        <button class="clear-btn" onclick="clearCart()">
+            Clear Cart
+        </button>
+    </div>
+
+</div>
+
+<!-- Checkout Modal -->
+
+<div class="modal" id="checkoutModal">
+
+    <div class="modal-content">
+
+        <span class="close" onclick="closeCheckout()">&times;</span>
+
+        <h2>Checkout</h2>
+
+        <input type="text" id="customerName" placeholder="Enter Your Name">
+
+        <textarea id="address" placeholder="Enter Delivery Address"></textarea>
+
+        <h3>Total Amount: ₹<span id="checkoutTotal">0</span></h3>
+
+        <button class="order-btn" onclick="placeOrder()">
+            Place Order
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
